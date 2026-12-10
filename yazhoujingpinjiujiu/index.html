@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲精pin久久在久久美亚精_亚洲精选品质生活方式_美亚精品内容平台</title>
+<meta name="description" content="亚洲精pin久久在久久美亚精，聚焦亚洲精选品质生活内容，汇集美亚精品牌故事、精选榜单、生活美学与城市体验，为用户提供可信赖的精品资讯与深度解析。">
+<meta name="keywords" content="亚洲精pin久久在久久美亚精,亚洲精选,美亚精,品质生活,精品资讯">
+<link rel="canonical" href="https://www.yazhou-jingpin.example.com/">
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1c6e8c;
+  --accent:#d98324;
+  --accent-2:#f2b544;
+  --ink:#15232e;
+  --ink-soft:#41535f;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --line:#dbe4ec;
+  --ok:#2e7d5b;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,61,92,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px;}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;letter-spacing:0;
+}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;
+}
+nav.main a:hover,nav.main a:focus{background:#e8f1f6;color:var(--brand);text-decoration:none;}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  font-size:1.4rem;line-height:1;padding:.35rem .65rem;cursor:pointer;color:var(--brand);
+}
+@media(max-width:900px){
+  .menu-btn{display:block;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;padding:.6rem 0;}
+  nav.main a{padding:.8rem 1.4rem;border-radius:0;}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 85% -10%,rgba(217,131,36,.28),transparent 60%),
+    linear-gradient(150deg,#0c334d 0%,#155a7a 55%,#1f7a94 100%);
+  color:#eaf4f8;padding:4.6rem 0 4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:70px;
+  background:linear-gradient(to bottom right,transparent 49.6%,var(--bg) 50%);
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:.4rem 0 1rem;font-weight:800;letter-spacing:.5px;}
+.hero .eyebrow{
+  display:inline-block;background:rgba(242,181,68,.18);border:1px solid rgba(242,181,68,.55);
+  color:#ffd98a;padding:.28rem .8rem;border-radius:999px;font-size:.83rem;letter-spacing:1px;
+}
+.hero p.lead{font-size:1.05rem;color:#cfe4ee;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.4rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#23150a;box-shadow:0 8px 20px rgba(217,131,36,.35);}
+.btn-primary:hover{background:var(--accent-2);color:#23150a;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#eaf4f8;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;height:180px;object-fit:cover;width:100%;}
+.hero-card h2{font-size:1rem;margin:.9rem 0 .3rem;color:#fff;}
+.hero-card p{font-size:.88rem;color:#cbe0ea;margin:0;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;max-width:620px;}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.75rem;text-align:center;}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffd98a;}
+.hero-stats span{font-size:.8rem;color:#c3dae6;}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero{padding-top:3rem;}
+}
+
+/* section base */
+section.block{padding:3.6rem 0;}
+section.block:nth-of-type(even){background:#fff;}
+.sec-head{max-width:760px;margin-bottom:2rem;}
+.sec-head .kicker{
+  color:var(--accent);font-weight:800;letter-spacing:2px;font-size:.82rem;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;color:var(--brand);}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.97rem;}
+
+/* intro / features */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(15,61,92,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d8e4;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand);}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:#e6f2f7;color:var(--brand-2);font-weight:800;font-size:1.05rem;margin-bottom:.7rem;
+}
+@media(max-width:900px){.grid-3{grid-template-columns:1fr 1fr;}}
+@media(max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+/* filter + list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;}
+.filter-bar .lbl{font-size:.88rem;color:var(--ink-soft);font-weight:700;margin-right:.3rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.tag:focus-visible{outline:3px solid var(--accent-2);}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:200px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;}
+@media(max-width:640px){.search-box{margin-left:0;width:100%;}.search-box input{flex:1;min-width:0;}}
+
+.article-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.post img{height:172px;object-fit:cover;width:100%;}
+.post-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.post .cat{font-size:.76rem;font-weight:800;color:var(--accent);letter-spacing:1px;}
+.post h3{font-size:1.02rem;margin:.35rem 0 .5rem;color:var(--brand);line-height:1.5;}
+.post p{font-size:.89rem;color:var(--ink-soft);margin:0 0 .9rem;flex:1;}
+.post .meta{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:#7b8c98;}
+.mini-btn{
+  border:1px solid var(--line);background:#f7fafc;border-radius:9px;padding:.3rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:all .16s ease;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent);}
+.mini-btn.liked{background:#fdeede;border-color:var(--accent);color:#a35d10;}
+.mini-btn.saved{background:#e6f2f7;border-color:var(--brand-2);color:var(--brand-2);}
+.post .actions{display:flex;gap:.5rem;margin-top:auto;}
+.empty-tip{display:none;text-align:center;padding:2rem;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+@media(max-width:1024px){.article-list{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:640px){.article-list{grid-template-columns:1fr;}}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid #cfe0ea;}
+.timeline li{position:relative;margin-bottom:1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-2.09rem;top:.5rem;width:14px;height:14px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px #f0d6b3;
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand);}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700;}
+.timeline p{margin:.25rem 0 0;font-size:.9rem;color:var(--ink-soft);}
+
+/* quote / brand */
+.brand-panel{
+  background:linear-gradient(135deg,#0f3d5c,#1c6e8c 70%,#2589a2);
+  color:#e9f4f9;border-radius:22px;padding:2.6rem;display:grid;grid-template-columns:1.1fr .9fr;
+  gap:2rem;align-items:center;box-shadow:var(--shadow);
+}
+.brand-panel h2{color:#ffd98a;margin:0 0 .8rem;font-size:1.5rem;}
+.brand-panel p{color:#cfe4ee;font-size:.95rem;margin:0 0 .8rem;}
+.brand-panel ul{margin:0;padding-left:1.1rem;color:#d9eaf2;font-size:.93rem;}
+.brand-panel li{margin-bottom:.35rem;}
+.brand-panel img{border-radius:14px;height:220px;object-fit:cover;width:100%;}
+@media(max-width:860px){.brand-panel{grid-template-columns:1fr;padding:1.8rem;}}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f2f8fb;}
+.faq-q .ind{color:var(--accent);font-weight:800;transition:transform .2s ease;}
+.faq-item.open .faq-q .ind{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.92rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;}
+.comment-row{display:flex;gap:.9rem;padding:1rem 0;border-bottom:1px dashed var(--line);}
+.comment-row:last-child{border-bottom:0;}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;display:grid;place-items:center;font-weight:800;flex:none;}
+.comment-row strong{font-size:.92rem;color:var(--brand);}
+.comment-row p{margin:.2rem 0 0;font-size:.9rem;color:var(--ink-soft);}
+.comment-name{cursor:pointer;border-bottom:1px dotted var(--brand-2);}
+.report-link{font-size:.78rem;color:#8a9aa5;cursor:pointer;background:none;border:0;padding:0;margin-left:.6rem;}
+.report-link:hover{color:var(--accent);text-decoration:underline;}
+
+/* footer */
+footer.site{background:#0b2c42;color:#b9cfdb;padding:3rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer.site a{color:#b9cfdb;}
+footer.site a:hover{color:var(--accent-2);}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+footer.site li{margin-bottom:.45rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fabb9;}
+@media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:560px){.foot-grid{grid-template-columns:1fr;}}
+
+/* toast, backtop, modal */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#15232e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:400;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#backtop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(15,61,92,.35);z-index:300;
+}
+#backtop.show{display:block;}
+#backtop:hover{background:var(--brand-2);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,44,66,.55);display:none;place-items:center;z-index:500;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.7rem;box-shadow:var(--shadow);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.15rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;}
+.modal .close-row{text-align:right;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="亚洲精pin久久在久久美亚精 首页">
+      <span class="mark" aria-hidden="true">亚精</span>
+      <span>亚洲精pin久久在久久美亚精</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台简介</a></li>
+        <li><a href="#selection">精选榜单</a></li>
+        <li><a href="#stories">品牌故事</a></li>
+        <li><a href="#city">城市生活</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">读者之声</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">亚洲精选 · 品质生活</span>
+          <h1>亚洲精pin久久在久久美亚精，为品质生活建立长期可信的精选标准</h1>
+          <p class="lead">亚洲精pin久久在久久美亚精是一个聚焦亚洲优质品牌与生活方式的精品内容平台。我们以长期观察的方式记录美亚精品牌成长、精选榜单、城市美学与消费趋势，让每一次选择都有据可依。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#selection">浏览精选榜单</a>
+            <a class="btn btn-ghost" href="#about">了解平台理念</a>
+          </div>
+          <div class="hero-stats" aria-label="平台数据概览">
+            <div><strong>860+</strong><span>精选品牌档案</span></div>
+            <div><strong>42</strong><span>亚洲城市观察</span></div>
+            <div><strong>12年</strong><span>持续内容追踪</span></div>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="本周编辑精选">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=70" alt="亚洲精选生活方式主题的服饰与器物陈列，体现美亚精品牌设计气质" loading="lazy">
+          <h2>本周编辑精选</h2>
+          <p>美亚精品牌以“克制、耐用、可长期使用”为核心，从材料溯源到日常使用体验，我们整理出一份可复用的判断框架。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Platform</span>
+        <h2>亚洲精pin久久在久久美亚精的平台主张</h2>
+        <p>我们相信，精选不是一次性的推荐，而是一套可以持续验证的标准。亚洲精pin久久在久久美亚精围绕材料、工艺、使用体验与长期价值四个维度，为读者建立稳定而清晰的判断路径。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">01</div>
+          <h3>精选标准透明</h3>
+          <p>每一条入选记录都标注观察维度与时间，亚洲精选内容不依赖单一流量指标，而是以真实使用反馈与长期口碑作为判断基础。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">02</div>
+          <h3>长期主义视角</h3>
+          <p>美亚精品牌的成长往往跨越数年。我们持续跟踪其产品迭代与工艺变化，避免只呈现某一时刻的高光，而忽略真实的长期表现。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">03</div>
+          <h3>生活场景落地</h3>
+          <p>品质生活需要落到日常。亚洲精pin久久在久久美亚精把精选榜单与城市生活场景结合，让读者在真实情境中理解一件物品的价值。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="selection">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Selection</span>
+        <h2>亚洲精选榜单与美亚精观察记录</h2>
+        <p>以下内容涵盖器物、服饰、餐饮与城市空间四个方向。使用标签筛选或搜索关键词，可以快速定位你关心的亚洲精选条目。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="榜单筛选">
+        <span class="lbl">标签筛选：</span>
+        <button class="tag active" data-cat="all">全部</button>
+        <button class="tag" data-cat="器物">器物</button>
+        <button class="tag" data-cat="服饰">服饰</button>
+        <button class="tag" data-cat="餐饮">餐饮</button>
+        <button class="tag" data-cat="空间">空间</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索榜单</label>
+          <input id="searchInput" type="search" placeholder="搜索品牌或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="post" data-cat="器物">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70" alt="亚洲精选陶瓷器物陈列，体现美亚精品牌的材料与工艺质感" loading="lazy">
+          <div class="post-body">
+            <span class="cat">器物</span>
+            <h3>一只陶杯的十二道工序</h3>
+            <p>从泥料筛选到釉面烧成，亚洲精pin久久在久久美亚精记录美亚精陶艺工作室的完整流程，解析手作器物为何值得长期使用。</p>
+            <div class="meta"><span>2026-11-18</span><span>阅读 3.2k</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-count="128">♡ 点赞 <span>128</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="服饰">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="亚洲精选服饰陈列，展示美亚精品牌克制而耐用的设计风格" loading="lazy">
+          <div class="post-body">
+            <span class="cat">服饰</span>
+            <h3>克制设计为何更耐穿</h3>
+            <p>美亚精服饰品牌在版型与面料上的取舍，决定了衣物的生命周期。我们梳理出三条可复用的选购与保养方法。</p>
+            <div class="meta"><span>2026-11-10</span><span>阅读 2.7k</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-count="96">♡ 点赞 <span>96</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="餐饮">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="亚洲精选餐厅用餐场景，呈现美亚精餐饮品牌的食材与用餐氛围" loading="lazy">
+          <div class="post-body">
+            <span class="cat">餐饮</span>
+            <h3>小馆菜单里的季节逻辑</h3>
+            <p>亚洲精选餐饮观察：美亚精主厨如何以当季食材调整菜单，在稳定风味与控制成本之间找到平衡点。</p>
+            <div class="meta"><span>2026-10-29</span><span>阅读 4.1k</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-count="204">♡ 点赞 <span>204</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="空间">
+          <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800&q=70" alt="亚洲精选城市空间设计，展示美亚精品牌对光线与材质的使用" loading="lazy">
+          <div class="post-body">
+            <span class="cat">空间</span>
+            <h3>社区书店的光线与动线</h3>
+            <p>一次关于美亚精空间设计的实地观察：如何用自然光与低饱和材质，让阅读行为自然发生并延长停留时间。</p>
+            <div class="meta"><span>2026-10-15</span><span>阅读 1.9k</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-count="77">♡ 点赞 <span>77</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="器物">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=70" alt="亚洲精选家居器物与家具搭配，体现亚洲精pin长久耐用的选品理念" loading="lazy">
+          <div class="post-body">
+            <span class="cat">器物</span>
+            <h3>木作家具的修补价值</h3>
+            <p>亚洲精pin久久在久久美亚精长期观察发现，可修补结构是家具延长寿命的关键。我们整理维修成本与使用年限的对照。</p>
+            <div class="meta"><span>2026-09-30</span><span>阅读 2.2k</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-count="143">♡ 点赞 <span>143</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="空间">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="亚洲精选共享办公空间，体现美亚精城市生活方式与空间品质" loading="lazy">
+          <div class="post-body">
+            <span class="cat">空间</span>
+            <h3>共享办公的安静角落</h3>
+            <p>美亚精空间观察：在开放与私密之间，声学处理与座位密度如何影响一天的工作效率与情绪稳定。</p>
+            <div class="meta"><span>2026-09-12</span><span>阅读 1.6k</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-count="61">♡ 点赞 <span>61</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的精选内容，试试其他标签或关键词。</p>
+    </div>
+  </section>
+
+  <section class="block" id="stories">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Brand Stories</span>
+        <h2>美亚精品牌故事与观察脉络</h2>
+        <p>亚洲精pin久久在久久美亚精以时间为线索，记录美亚精品牌从工作室到稳定供给的过程，也记录我们对品质生活的理解如何逐步清晰。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <ul class="timeline">
+            <li>
+              <time datetime="2026-11">2026年11月</time>
+              <h3>材料溯源专题上线</h3>
+              <p>我们完成对六家美亚精工作室的材料溯源走访，记录原料来源、加工方式与耐用性测试结果，形成可复用的对照表。</p>
+            </li>
+            <li>
+              <time datetime="2026-08">2026年8月</time>
+              <h3>亚洲精选城市联动</h3>
+              <p>亚洲精选内容首次与四座城市的在地空间合作，把榜单条目落到实际场景，让读者在现场理解美亚精产品与空间的关系。</p>
+            </li>
+            <li>
+              <time datetime="2026-05">2026年5月</time>
+              <h3>读者评审团成立</h3>
+              <p>由长期读者组成的评审团参与美亚精条目复核，提供跨季节、跨场景的使用反馈，减少单一视角带来的判断偏差。</p>
+            </li>
+            <li>
+              <time datetime="2026-02">2026年2月</time>
+              <h3>精选标准第三版发布</h3>
+              <p>亚洲精pin久久在久久美亚精将观察维度细化为材料、工艺、体验与长期价值四项，并公开每项的判断依据与复核周期。</p>
+            </li>
+          </ul>
+        </div>
+        <div class="brand-panel" style="grid-template-columns:1fr;">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="美亚精品牌工作室内的材料样本与手作工具，体现亚洲精选的工艺观察" loading="lazy">
+          <div>
+            <h2>为什么坚持“长期观察”</h2>
+            <p>一件物品在第一次使用时的表现，往往无法说明它是否值得长期保留。亚洲精pin久久在久久美亚精选择用更长的时间周期记录美亚精品牌与产品，观察磨损、修补与二次使用，再给出结论。</p>
+            <ul>
+              <li>记录真实使用周期，而非短期体验</li>
+              <li>公开判断维度，允许读者复核</li>
+              <li>把城市生活场景纳入观察范围</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="city">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">City Life</span>
+        <h2>亚洲精选城市生活方式地图</h2>
+        <p>亚洲精pin久久在久久美亚精把精选榜单延伸到城市日常：一间安静的书店、一条适合散步的街区、一家愿意解释食材来源的小馆，都是品质生活的组成部分。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>街区散步路线</h3>
+          <p>以低密度商业与老建筑为主的街区，更适合观察美亚精空间品牌如何与在地生活共存。我们整理了三条步行时长在九十分钟以内的路线。</p>
+        </article>
+        <article class="card">
+          <h3>周末小馆清单</h3>
+          <p>亚洲精选餐饮条目强调菜单稳定性与食材透明度。美亚精主厨愿意解释季节变化对菜单的影响，这通常意味着更可靠的出品。</p>
+        </article>
+        <article class="card">
+          <h3>器物修补去处</h3>
+          <p>当一件器物出现磨损，修补往往比替换更值得。亚洲精pin久久在久久美亚精收集了可提供长期维护的工作室信息，方便读者延长物品使用寿命。</p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:1.4rem;">
+        <article class="card">
+          <h3>城市观察方法</h3>
+          <p>我们建议带着具体问题走进城市：光线从哪里来、动线是否顺畅、材质是否耐久。回答这些问题，比记录打卡位置更有价值，也更接近亚洲精选的初衷。</p>
+        </article>
+        <article class="card">
+          <h3>读者共建计划</h3>
+          <p>美亚精条目欢迎长期居住者提供补充信息。你可以通过页脚的投稿入口提交观察记录，编辑团队会在核实后纳入亚洲精选城市地图的更新。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于亚洲精pin久久在久久美亚精的常见问题</h2>
+        <p>以下问题来自读者反馈，涉及精选标准、内容更新与投稿方式，帮助你更快理解平台的工作方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亚洲精pin久久在久久美亚精的精选标准是什么？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">我们从材料、工艺、使用体验与长期价值四个维度评估条目，每项都有公开的判断依据，并设置复核周期。美亚精条目并非一次入选即长期有效，出现明显变化时会重新评估。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">榜单内容多久更新一次？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">常规条目每季度复核一次，涉及季节食材或城市空间的条目会随场景变化调整。亚洲精选的重大更新会在品牌故事板块以时间线方式记录，方便读者追踪。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交自己的观察记录？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">页脚提供投稿入口。请尽量附上时间、地点与具体使用场景，编辑团队会核实信息后决定是否纳入美亚精城市地图或精选条目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台是否接受品牌合作？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">亚洲精pin久久在久久美亚精接受信息澄清与资料补充，但不以合作费用影响入选结论。所有合作相关内容会明确标注，读者可自行判断。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="talk">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2>读者之声与精选讨论</h2>
+        <p>读者的长期反馈是亚洲精pin久久在久久美亚精持续修正判断的重要来源。以下讨论来自不同城市的读者，围绕美亚精条目展开。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-row">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <strong class="comment-name" data-name="林女士" data-info="居住于杭州，关注器物与城市空间，参与亚洲精选评审团已两年。">林女士</strong>
+            <p>按照材料溯源的对照表重新检查了家里的陶器，发现之前忽略的釉面细节确实影响使用寿命，这类亚洲精选内容很实用。</p>
+            <button class="report-link" data-report="林女士的评论">举报</button>
+          </div>
+        </div>
+        <div class="comment-row">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <strong class="comment-name" data-name="周先生" data-info="居住于成都，长期关注餐饮与街区生活，是美亚精城市地图的投稿读者。">周先生</strong>
+            <p>小馆菜单的季节逻辑写得很克制，没有夸张描述。亚洲精pin久久在久久美亚精把成本与风味之间的取舍讲清楚了，值得反复阅读。</p>
+            <button class="report-link" data-report="周先生的评论">举报</button>
+          </div>
+        </div>
+        <div class="comment-row">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <strong class="comment-name" data-name="陈同学" data-info="居住于广州，学习设计专业，关注亚洲精选中的空间与材质议题。">陈同学</strong>
+            <p>社区书店的光线与动线那篇让我重新理解了空间设计。美亚精条目给出的观察方法，比单纯的效果图展示更有参考价值。</p>
+            <button class="report-link" data-report="陈同学的评论">举报</button>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:.7rem;">
+        <button class="btn btn-primary" id="copyLinkBtn">复制本页链接</button>
+        <button class="btn btn-ghost" style="border-color:var(--brand-2);color:var(--brand-2);" id="shareBtn">分享给朋友</button>
+        <button class="btn btn-ghost" style="border-color:var(--line);color:var(--ink-soft);" id="submitBtn">投稿入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>亚洲精pin久久在久久美亚精</h3>
+        <p style="font-size:.9rem;color:#a8c2cf;margin:0;">聚焦亚洲精选品质生活内容，记录美亚精品牌成长、精选榜单与城市生活观察，为读者提供长期可信的判断参考。</p>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <ul>
+          <li><a href="#about">平台简介</a></li>
+          <li><a href="#selection">精选榜单</a></li>
+          <li><a href="#stories">品牌故事</a></li>
+          <li><a href="#city">城市生活</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#talk">读者之声</a></li>
+          <li><a href="#talk" id="footSubmit">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于精选</h3>
+        <ul>
+          <li>材料与工艺观察</li>
+          <li>长期使用反馈</li>
+          <li>城市场景落地</li>
+          <li>公开判断依据</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 亚洲精pin久久在久久美亚精 · 亚洲精选内容平台</span>
+      <span>更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backtop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
+  <div class="modal">
+    <h3 id="infoTitle">读者信息</h3>
+    <p id="infoBody"></p>
+    <div class="close-row"><button class="btn btn-primary" data-close="infoModal">知道了</button></div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">举报反馈</h3>
+    <p id="reportBody">感谢你的反馈，我们会尽快核实相关内容。</p>
+    <div class="close-row"><button class="btn btn-primary" data-close="reportModal">提交并关闭</button></div>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>欢迎提交你在城市中观察到的美亚精空间、器物或餐饮记录。请附上时间、地点与具体使用场景，编辑团队会核实后决定是否纳入亚洲精选条目。</p>
+    <p style="color:var(--ok);font-weight:700;">投稿邮箱：editor@yazhou-jingpin.example.com</p>
+    <div class="close-row"><button class="btn btn-primary" data-close="submitModal">好的</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var tags = document.querySelectorAll('.filter-bar .tag');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#articleList .post'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var catOk = (currentCat === 'all') || (p.getAttribute('data-cat') === currentCat);
+      var text = p.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      currentCat = t.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('正在筛选：' + searchInput.value.trim());
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      span.textContent = n;
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span>' + n + '</span>';
+      // 重新绑定 span 引用
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var infoModal = document.getElementById('infoModal');
+  var infoTitle = document.getElementById('infoTitle');
+  var infoBody = document.getElementById('infoBody');
+  document.querySelectorAll('.comment-name').forEach(function(el){
+    el.addEventListener('click', function(){
+      infoTitle.textContent = el.getAttribute('data-name');
+      infoBody.textContent = el.getAttribute('data-info');
+      infoModal.classList.add('show');
+    });
+  });
+
+  /* 举报反馈弹窗 */
+  var reportModal = document.getElementById('reportModal');
+  var reportBody = document.getElementById('reportBody');
+  document.querySelectorAll('.report-link').forEach(function(el){
+    el.addEventListener('click', function(){
+      reportBody.textContent = '你正在举报：' + el.getAttribute('data-report') + '。感谢你的反馈，我们会尽快核实。';
+      reportModal.classList.add('show');
+    });
+  });
+
+  /* 投稿入口弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var submitBtn = document.getElementById('submitBtn');
+  var footSubmit = document.getElementById('footSubmit');
+  if(submitBtn) submitBtn.addEventListener('click', function(){ submitModal.classList.add('show'); });
+  if(footSubmit) footSubmit.addEventListener('click', function(e){ e.preventDefault(); submitModal.classList.add('show'); });
+
+  /* 关闭弹窗 */
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.getElementById(b.getAttribute('data-close')).classList.remove('show');
+    });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：已将本页推荐给朋友');
+  });
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) backtop.classList.add('show');
+    else backtop.classList.remove('show');
+  });
+  backtop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "亚洲精pin久久在久久美亚精",
+  "alternateName": "亚洲精选内容平台",
+  "url": "https://www.yazhou-jingpin.example.com/",
+  "description": "亚洲精pin久久在久久美亚精，聚焦亚洲精选品质生活内容，汇集美亚精品牌故事、精选榜单、生活美学与城市体验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "亚洲精pin久久在久久美亚精",
+    "url": "https://www.yazhou-jingpin.example.com/",
+    "foundingDate": "2014"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yazhou-jingpin.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "亚洲精选榜单",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "一只陶杯的十二道工序" },
+      { "@type": "ListItem", "position": 2, "name": "克制设计为何更耐穿" },
+      { "@type": "ListItem", "position": 3, "name": "小馆菜单里的季节逻辑" },
+      { "@type": "ListItem", "position": 4, "name": "社区书店的光线与动线" },
+      { "@type": "ListItem", "position": 5, "name": "木作家具的修补价值" },
+      { "@type": "ListItem", "position": 6, "name": "共享办公的安静角落" }
+    ]
+  }
+}
+</script>
+</body>
+</html>
